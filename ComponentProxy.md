@@ -23,3 +23,6 @@ public class MyProxy : ComponentProxy
     }
 }
 ```
+
+**IMPORTANT**:  
+Your proxy class can use types from the game's assemblies _inside_ a method, but it cannot have methods, fields, or properties that return or have parameters of types from the game's assemblies. This is an issue with the Unity Editor since it loads type definitions for methods, fields and properties and cannot find them.
