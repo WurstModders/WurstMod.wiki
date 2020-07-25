@@ -13,5 +13,5 @@ IMPORTANT: The collider is how H3 determines what you're pointing at so it's siz
 1. Lastly, edit your button as you normally would in Unity.
 
 ### Everything else
-Pretty much everything else is created as it would normally be in Unity.
+Pretty much everything else is created as it would normally be in Unity.  
 NOTE: Fonts are not currently copied over to Text objects.
