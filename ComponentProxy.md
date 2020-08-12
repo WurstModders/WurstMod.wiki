@@ -1,5 +1,5 @@
-ComponentProxies are a quick shortcut to creating a component for the editor to represent a different component in the game.  
-You only need to proxy a component if you are directly proxying a MonoBehaviour from the game's assemblies, or expanding a single component into multiple components or a whole object. Otherwise, you can create a MonoBehaviour normally. 
+ComponentProxies are an easy way of quickly proxying MonoBehaviours from the game's assemblies for use in Unity Editor. Since we can't directly use the game's scripts these will act as a way of storing the editor data and then initializing the proper component and copying that data over on run-time.  
+You do not need to use a ComponentProxy for your own custom scripts.
 
 Example:
 ```CS
