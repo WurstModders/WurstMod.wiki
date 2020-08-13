@@ -18,8 +18,8 @@ public class MyProxy : ComponentProxy
         proxied.MyInt = MyInt;
         proxied.MyString = MyString;
 
-        // Lastly, return true to signify we want to delete the proxy script from the object when finished
-        return true;
+        // And finally, if you no longer need this component to be on the object we can destroy it.
+        Destroy(this);
     }
 }
 ```
