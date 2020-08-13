@@ -1,5 +1,3 @@
-**NOTE: This feature is currently not in an official release. You will need to download or clone the repository and build the project yourself to access it.**
-
 Any DLL file placed inside your map folder will be loaded with your map, so to include custom scripts you will need to create a class library project.
 
 
