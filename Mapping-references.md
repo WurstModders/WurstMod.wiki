@@ -1,0 +1,2 @@
+### Reference size for player:  
+[According to Anton on Discord](https://cdn.discordapp.com/attachments/507728191948062730/723300821327937566/unknown.png), the _minimum_ size for door frames should be 2.1m tall and 1.2m wide
