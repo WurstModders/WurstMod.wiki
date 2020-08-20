@@ -5,6 +5,7 @@ How-To's
 
 Mapping References
 - [Mapping Guidelines](https://github.com/Nolenz/WurstMod/wiki/Mapping-guidelines)
+- [Material Properties](https://github.com/Nolenz/WurstMod/wiki/Material-Properties-(PMat))
 
 Developer References
 - [ComponentProxy](https://github.com/Nolenz/WurstMod/wiki/ComponentProxy)
