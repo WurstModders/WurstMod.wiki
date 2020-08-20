@@ -3,5 +3,8 @@ How-To's
 - [Creating custom scripts](https://github.com/Nolenz/WurstMod/wiki/Creating-Custom-Scripts)
 - [Creating in-game menus](https://github.com/Nolenz/WurstMod/wiki/Creating-Menus)
 
+Mapping References
+- [Mapping Guidelines](https://github.com/Nolenz/WurstMod/wiki/Mapping-guidelines)
+
 Developer References
 - [ComponentProxy](https://github.com/Nolenz/WurstMod/wiki/ComponentProxy)
