@@ -1,4 +1,3 @@
-## Scene Patchers
 Scene patchers are a special class that allows you to patch any scene (vanilla or modded) after it's been loaded. Useful for making quick modifications to existing scenes without needing to create an entirely new map.
 
 Creating one of these is really simple. Make a new class anywhere in your project and have it derive from the `ScenePatcher` class.  
