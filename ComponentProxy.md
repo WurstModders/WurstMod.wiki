@@ -14,6 +14,8 @@ public class MyProxy : ComponentProxy
     // Higher values resolve before lower ones, with the default being 1
     public virtual int ResolveOrder => 1;
 
+    // This method is called while the scene is loading in-game.
+    // It is similar to Awake(), but called directly by the loader.
     public override void InitializeComponent()
     {
         // Your code to create and initialize the proxied elements go here.
