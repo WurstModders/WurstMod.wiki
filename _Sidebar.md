@@ -8,4 +8,5 @@ Mapping References
 - [Material Properties](https://github.com/Nolenz/WurstMod/wiki/Material-Properties-(PMat))
 
 Developer References
-- [ComponentProxy](https://github.com/Nolenz/WurstMod/wiki/ComponentProxy)
+- [Component Proxies](https://github.com/Nolenz/WurstMod/wiki/ComponentProxy)
+- [Scene Patchers](https://github.com/Nolenz/WurstMod/wiki/ScenePatcher)
