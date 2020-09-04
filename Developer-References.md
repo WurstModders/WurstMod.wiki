@@ -1,0 +1,5 @@
+- Scene Exporters: Scene validation for custom game modes
+- Scene Loaders: Scene loading for custom game modes
+- [Scene Patchers](https://github.com/Nolenz/WurstMod/wiki/ScenePatcher): Scene patching for making small modifications to existing scenes
+- Object References: Automatic discovery of important game objects or components in the loaded scene
+- [Component Proxies](https://github.com/Nolenz/WurstMod/wiki/ComponentProxy): Improved MonoBehaviour class for proxying components and game object export validation
