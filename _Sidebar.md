@@ -1,5 +1,6 @@
 Step-by-step Guides
-- Creating a map
+- [Setting up your environment](https://github.com/Nolenz/WurstMod/wiki/Setting-up-your-environment)
+- Creating your first map
 - [Creating custom scripts](https://github.com/Nolenz/WurstMod/wiki/Creating-Custom-Scripts)
 - [Creating in-game menus](https://github.com/Nolenz/WurstMod/wiki/Creating-Menus)
 
