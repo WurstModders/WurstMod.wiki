@@ -1,5 +1,5 @@
 Quick Start
-- [Installing WurstMod]()
+- [Installing WurstMod](https://github.com/Nolenz/WurstMod/wiki/Installing-WurstMod)
 - [Installing Custom Maps]()
 
 Step-by-step Mapping Guides
