@@ -1,4 +1,8 @@
-Step-by-step Guides
+Quick Start
+- [Installing WurstMod]()
+- [Installing Custom Maps]()
+
+Step-by-step Mapping Guides
 - [Setting up your environment](https://github.com/Nolenz/WurstMod/wiki/Setting-up-your-environment)
 - Creating your first map
 - [Creating custom scripts](https://github.com/Nolenz/WurstMod/wiki/Creating-Custom-Scripts)
