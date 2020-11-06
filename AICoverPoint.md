@@ -12,4 +12,4 @@ AICoverPoint is a simple marker used to describe points where Sosigs can take co
 No configurable fields.
 
 ## Usage
-Scatter these around your map on the ground behind anything that could potentially be used as cover, and cover will automatically be calculated at runtime. Rotation does not matter.
+Placed on the ground behind anything that could potentially be used as cover, and cover will automatically be calculated at runtime. Rotation does not matter.
