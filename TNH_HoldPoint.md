@@ -9,7 +9,7 @@
 TNH_HoldPoint describes all features of a hold point in Take and Hold.
 
 ## Field Breakdown
-- **Bounds:** A set DISABLED GameObjects using meshes with no colliders that encompass the entire Hold Point.
+- **Bounds:** A set of DISABLED GameObjects using meshes with no colliders that encompass the entire Hold Point.
 - **NavBlockers:** A DISABLED parent object with DISABLED children. These become active during a Hold, and have colliders on the `NavBlock` layer to prevent the player from leaving the hold area. Place collider objects on the entrances to a hold point. _MINIMUM: 0_
 - **BarrierPoints:** Parent container for barriers. All children of this object must be `TNH_DestructibleBarrierPoint`. _MINIMUM: 0_
 - **CoverPoints:** Parent container for cover points. All children of this object must be `AICoverPoint`. _MINIMUM: 0_
