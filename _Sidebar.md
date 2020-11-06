@@ -11,5 +11,6 @@ Step-by-step Mapping Guides
 Mapping References
 - [Mapping Guidelines](https://github.com/Nolenz/WurstMod/wiki/Mapping-guidelines)
 - [Material Properties](https://github.com/Nolenz/WurstMod/wiki/Material-Properties-(PMat))
+- [[Component Descriptions]]
 
 [Developer References](https://github.com/Nolenz/WurstMod/wiki/Developer-References)
