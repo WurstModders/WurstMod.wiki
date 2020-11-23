@@ -1,6 +1,6 @@
 Quick Start
 - [Installing WurstMod](https://github.com/Nolenz/WurstMod/wiki/Installing-WurstMod)
-- [Installing Custom Maps](https://github.com/Nolenz/WurstMod/wiki/Installing-Custom-Levels)
+- [Installing Custom Levels](https://github.com/Nolenz/WurstMod/wiki/Installing-Custom-Levels)
 
 Step-by-step Mapping Guides
 - [Setting up your environment](https://github.com/Nolenz/WurstMod/wiki/Setting-up-your-environment)
