@@ -22,4 +22,4 @@ In this guide you will:
 1. In the project window at the bottom of the editor, navigate into the Scenes folder and open one of the debug scenes.
 1. Exporting maps is pretty simple, in the menu bar, select Wurst Mod > Export Window.
 1. In the newly opened export window, click the export scene button.  
-This will check your scene, ensuring everything is valid for the gamemode you have selected and then export your scene to the `AssetBundles/` folder in your Unity project. The last step is copying this generated folder into your H3VR custom levels folder.
+This will check your scene, ensuring everything is valid for the gamemode you have selected and then export your scene to the `AssetBundles/` folder in your Unity project. The last step is adding your level as a Deli mod asset so it can be loaded in-game
