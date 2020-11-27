@@ -152,3 +152,49 @@ RequiredComponents<RigidBody>(1, int.MaxValue, true, "You should add more RigidB
 ```
 
 That is all you need to create a custom gamemode!
+
+In the end, your script should look something like this (but with different specifics)
+```cs
+using WurstMod.Runtime;
+using WurstMod.UnityEditor.SceneExporters;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+using WurstMod.MappingComponents.Generic;
+using WurstMod.MappingComponents.Sandbox;
+using WurstMod.UnityEditor;
+
+namespace WurstMod.Gamemodes
+{
+    public class TutorialLoader : CustomSceneLoader
+    {
+        public override string GamemodeId => "frityet.tutorialGamemode"; //Example: anton.meatfortress
+
+        public override string BaseScene => "ProvingGrounds"; //Example: MF2_MainScene
+
+        //After the map is loaded, this method will be called
+        public override void PostLoad()
+        {
+            Debug.Log("Started Gamemode");
+        }
+        
+        public override string[] DestroyOnLoad => new[]
+        {
+            "_Animator_Spawning_",
+            "_Boards",
+            "_Env",
+            "AiLadderTest1"
+        };
+    }
+
+    public class TutorialExporter : SceneExporter
+    {
+        public override string GamemodeId => "frityet.tutorialGamemode";
+        public override void Validate(Scene scene, CustomScene root, ExportErrors err)
+        {
+            base.Validate(scene, root, err);
+            base.
+            RequiredComponents<GameObject>(5, int.MaxValue, true, "You should add more GameObjects!");
+        }
+    }
+}
+```
