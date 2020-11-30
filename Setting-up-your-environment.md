@@ -14,8 +14,9 @@ In this guide you will:
 
 ## Creating the project
 1. With Unity open on the projects screen, create a new project. Make sure you have 3D selected, and set the name and location to whatever you'd like. (You can also disable Analytics, but this doesn't make a difference)
-1. While you're waiting for the Editor to open, visit the [releases] page and downloaded the latest `WurstModWorkbench.unitypackage`.
-1. Once the Unity Editor is opened, on the menu bar go to Assets > Import Package > Custom Package... and then select the file you just downloaded and import everything.
+1. While you're waiting for the Editor to open, visit the [releases] page and downloaded the latest `WurstModWorkbench.unitypackage` and `TagManager.asset`
+1. Once the Unity Editor is opened, on the menu bar go to Assets > Import Package > Custom Package... and then select the workbench file you just downloaded and import everything.
+1. In your project folder, replace the `ProjectSettings/TagManager.asset` file when the one you downloaded.
 1. You can not move on to the next step
 
 ## Exporting
