@@ -1,6 +1,6 @@
 Since v2 WurstMod now comes packaged as a Deli mod, making installation as simple as ever.
 - [Install the latest version of Deli](https://github.com/nrgill28/Deli/wiki/Installation)
 - [Download the most recent release of WurstMod](https://github.com/Nolenz/WurstMod/releases)
-- Place the downloaded zip file in your game's `mods` folder. Do not extract it.
+- Place the downloaded deli file in your game's `mods` folder. Do not extract it.
 
 That's it!
